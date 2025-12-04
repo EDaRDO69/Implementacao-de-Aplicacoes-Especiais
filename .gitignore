@@ -1,0 +1,78 @@
+# ---------------------------
+# SISTEMA OPERACIONAL
+# ---------------------------
+# Arquivos temporários do Windows
+Thumbs.db
+Desktop.ini
+
+# Cache e temporários
+*.log
+*.tmp
+*.cache
+*.bak
+
+# ---------------------------
+# AMBIENTE PHP / SERVIDOR
+# ---------------------------
+# Arquivos do XAMPP
+xampp/
+htdocs/tmp/
+
+# Arquivos de ambiente local
+.env
+.env.local
+.env.*.local
+
+# ---------------------------
+# COMPOSER
+# ---------------------------
+vendor/
+composer.lock
+composer.phar
+
+# ---------------------------
+# ARQUIVOS DO SERVIDOR WEB
+# ---------------------------
+# Cache do PHP
+php_errors.log
+
+# ---------------------------
+# IDEs / EDITORES
+# ---------------------------
+
+# VS Code
+.vscode/
+
+# PHPStorm / JetBrains
+.idea/
+
+# NetBeans
+nbproject/
+
+# ---------------------------
+# UPLOADS / ARQUIVOS GERADOS
+# ---------------------------
+uploads/
+upload/
+tmp/
+cache/
+logs/
+pdf/
+img/
+
+# ---------------------------
+# SISTEMAS ESPECÍFICOS DO SEU PROJETO
+# ---------------------------
+# Remove qualquer backup gerado pelo PHP
+*.old
+*.save
+
+# Pastas de relatórios
+reports/
+relatorios/
+
+# ---------------------------
+# GIT
+# ---------------------------
+# Evitar repositórios embutidos
+**/.git

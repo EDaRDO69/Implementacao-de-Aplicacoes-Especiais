@@ -1,0 +1,39 @@
+Inserção de Aluno | TESTEManeirinho | 29/11/25 20:16:13 | -
+Inserção de Aluno | TESTEManeirinho | 29/11/25 20:18:50 | -
+Inserção de Aluno | TESTEManeirinho | 29/11/25 20:24:45 | -
+Inserção de Aluno | TESTEManeirinho | 29/11/25 20:26:22 | -
+Edição de Aluno | TESTEManeirinho | 29/11/25 20:33:38 | -
+Inserção de Aluno | TESTEManeirinho | 29/11/25 20:36:25 | -
+Edição de Aluno | TESTEManeirinho | 29/11/25 20:36:44 | -
+Edição de Aluno | TESTEManeirinho | 29/11/25 20:41:52 | -
+Edição de Aluno | TESTEManeirinho | 29/11/25 20:45:08 | -
+Edição de Aluno | TESTEManeirinho | 29/11/25 20:57:21 | -
+Inserção de Aluno | TESTEManeirinho | 29/11/25 21:06:38 | -
+Importação de dados | TESTEManeirinho | 29/11/25 21:12:27 | -
+Edição de Aluno | TESTEManeirinho | 29/11/25 21:13:21 | -
+Inserção de Aluno | Arthur_teste | 01/12/25 10:41:35 | -
+Edição de Aluno | Arthur_teste | 01/12/25 10:42:37 | -
+Edição de Aluno | Arthur_teste | 01/12/25 10:42:57 | -
+Edição de Aluno | Arthur_teste | 01/12/25 10:45:43 | -
+Remoção de Aluno | Arthur_teste | 01/12/25 10:58:51 | -
+Envio de Email | Arthur_teste | 01/12/25 10:59:37 | -
+Importação de dados | TESTEManeirinho | 01/12/25 11:16:25 | -
+Importação de dados | TESTEManeirinho | 01/12/25 11:18:14 | -
+Remoção de Aluno | TESTEManeirinho | 01/12/25 11:18:41 | -
+Remoção de Aluno | TESTEManeirinho | 01/12/25 11:18:45 | -
+Remoção de Aluno | TESTEManeirinho | 01/12/25 11:18:49 | -
+Inserção de Aluno | Eduardo Paim | 02/12/25 13:44:15 | -
+Edição de Aluno | Eduardo Paim | 02/12/25 13:45:32 | -
+Inserção de Aluno | Eduardo Paim | 02/12/25 14:09:54 | upload/692f1d62385f6-memoriasBras.pdf
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:11:39 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:11:45 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:11:49 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:11:54 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:00 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:04 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:09 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:13 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:20 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:24 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:30 | -
+Remoção de Aluno | Eduardo Paim | 02/12/25 14:12:34 | -

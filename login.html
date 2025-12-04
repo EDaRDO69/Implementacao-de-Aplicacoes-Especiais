@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="materialize/css/materialize.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <title>Login</title>
+  <style>
+    body {
+      font-family: "Lora", serif;
+    } 
+
+    .blue-grey.darken-6 {
+      background-color: #527d94 !important;
+    }
+
+    .gradiente {
+      background-image: linear-gradient(to top, #42A5F5, #dae0e6);
+    }
+
+    .btn-animation {
+      border-radius: 10px;
+      transition: all 0.25s ease;
+    }
+
+    .btn-animation:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .center-screen {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 10px;
+    }
+
+    .login-container {
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 400px;
+      width: 100%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .btn-login {
+      width: 100%;
+    }
+
+    .responsive-title {
+      font-size: clamp(24px, 2vw, 40px) !important;
+    }
+  </style>
+</head>
+<body>
+
+    <!-- Navbar superior com logo do site e botão de menu -->
+    <div class="navbar-fixed">
+        <nav class="blue-grey darken-6 z-depth-2">
+            <div class="nav-wrapper">
+                <a href="login.html" class="brand-logo center responsive-title">Aprovados OAB</a>
+            </div>
+        </nav>
+    </div>
+
+  <div class="center-screen gradiente">
+    <div class="login-container">
+      <h2 class="center-align">Login</h2> 
+      <form action="login.php" method="POST">
+
+        <div class="row">
+          <div class="input-field col s12">
+            <input id="email" type="email" name="email" class="validate" required>
+            <label for="email">E-mail</label>
+          </div>
+        </div>
+
+        <!-- <div class="row">
+          <div class="input-field col s12">
+            <input id="email" type="text" name="email" class="validate" required>
+            <label for="email">E-mail</label>
+          </div>
+        </div> -->
+
+        <div class="row">
+          <div class="input-field col s12">
+            <input id="password" type="password" name="password" class="validate" required>
+            <label for="password">Password</label>
+          </div>
+        </div>
+
+        <div class="row">
+          <button type="submit" class="btn green lighten-1 waves-effect waves-light btn-login z-depth-2 btn-animation">Entrar</button>
+        </div>
+
+        <div class="row center">
+          <a href="register.html" class="btn blue waves-effect waves-light z-depth-2 btn-animation" style="width: 100%;">Ir para o cadastro</a>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="materialize/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      M.updateTextFields(); //inicializa labels flutuantes
+    });
+  </script>
+</body>
+</html>
